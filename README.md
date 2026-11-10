@@ -1,18 +1,18 @@
-# BODYinTRANSIT
+# BODYinTRANSIT-Lab
 
-Research code for the RoSA benchmark reported in **“BODYinTRANSIT: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.”**
+Research code for the computational benchmark reported in **“BODYinTRANSIT-Lab: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.”**
 
-This repository contains the training and analysis code. It does **not** contain the BODYinTRANSIT dataset, trained checkpoints, or the third-party pretrained weights. The dataset is sensitive and is available under an End-User Licence Agreement (EULA).
+This repository contains the training and analysis code. It does **not** contain the BODYinTRANSIT-Lab dataset, trained checkpoints, or the third-party pretrained weights. The dataset is sensitive and is available under an End-User Licence Agreement (EULA).
 
 ## Experimental overview
 
-![BODYinTRANSIT experimental framework: real-time auditory manipulation, intended body transformation, and multimodal acquisition.](Acquisition_Overview.png)
+![BODYinTRANSIT-Lab experimental framework: real-time auditory manipulation, intended body transformation, and multimodal acquisition.](Acquisition_Overview.png)
 
-*Experimental framework for BODYinTRANSIT. Self-generated footsteps are modified and played back in real time; the study records kinematics and physiological signals, which are aligned during preprocessing. Sensor locations and intended body transformations are schematic.*
+*Experimental framework for BODYinTRANSIT-Lab. Self-generated footsteps are modified and played back in real time; the study records kinematics and physiological signals, which are aligned during preprocessing. Sensor locations and intended body transformations are schematic.*
 
 ## Dataset access
 
-Researchers can [request access to the BODYinTRANSIT dataset](https://imbodylab.com/data/bodyintransit-dataset-access/). Access requires completing and signing an End-User Licence Agreement (EULA); approved researchers receive credentials to the secure repository at Universidad Carlos III de Madrid.
+Researchers can [request access to the BODYinTRANSIT-Lab dataset](https://imbodylab.com/data/bodyintransit-dataset-access/). Access requires completing and signing an End-User Licence Agreement (EULA); approved researchers receive credentials to the secure repository at Universidad Carlos III de Madrid.
 
 After obtaining access, place the files in the following layout:
 
@@ -93,6 +93,6 @@ The manuscript source, raw data, generated visualizations, local checkpoints, an
 
 The code is available under the MIT License; see [`LICENSE`](LICENSE). Dataset access is governed by its EULA, and the pretrained checkpoint is governed by the upstream authors' terms. The MIT License does not grant rights to either.
 
-Please cite the BODYinTRANSIT paper:
+Please cite the BODYinTRANSIT-Lab paper:
 
-> [Authors]. “BODYinTRANSIT: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.” [Publication details and DOI to be added.]
+> [Authors]. “BODYinTRANSIT-Lab: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.” [Publication details and DOI to be added.]
