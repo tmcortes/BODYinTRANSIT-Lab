@@ -92,7 +92,17 @@ The manuscript source, raw data, generated visualizations, local checkpoints, an
 ## License and citation
 
 The code is available under the MIT License; see [`LICENSE`](LICENSE). Dataset access is governed by its EULA, and the pretrained checkpoint is governed by the upstream authors' terms. The MIT License does not grant rights to either.
-
 Please cite the BODYinTRANSIT-Lab paper:
 
-> [Authors]. “BODYinTRANSIT-Lab: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.” [Publication details and DOI to be added.]
+> Dehshibi, M. M., Martínez Cortés, T., D'Adamo, A., de la Prida, D., Azpicueta-Ruíz, L.-A., Turmo Vidal, L., Roel Lesur, M., Díaz-Durán, J. R., Väljamäe, A., Sánchez, A., Olugbade, T., Bianchi-Berthouze, N., Díaz-de-María, F., & Tajadura-Jiménez, A. (2026). “BODYinTRANSIT-Lab: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences.” *arXiv preprint arXiv:2611.14093*. https://arxiv.org/abs/2611.14093
+
+```bibtex
+@misc{dehshibi2026bodyintransitlabmultimodaldatasetinvestigating,
+      title={BODYinTRANSIT-Lab: A Multimodal Dataset for Investigating Sensory-Driven Transformations in Body Perception and Affective Experiences}, 
+      author={Mohammad Mahdi Dehshibi and Tomás Martínez Cortés and Amar D'Adamo and Daniel de la Prida and Luis-Antonio Azpicueta-Ruíz and Laia Turmo Vidal and Marte Roel Lesur and Joaquín R. Díaz-Durán and Alexander Väljamäe and Angel Sánchez and Temitayo Olugbade and Nadia Bianchi-Berthouze and Fernando Díaz-de-María and Ana Tajadura-Jiménez},
+      year={2026},
+      eprint={2611.14093},
+      archivePrefix={arXiv},
+      primaryClass={cs.HC},
+      url={[https://arxiv.org/abs/2611.14093](https://arxiv.org/abs/2611.14093)}, 
+}
